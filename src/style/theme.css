@@ -1,0 +1,17 @@
+
+:root{
+    --bg-page: #0f0f14;                 
+  --bg-card: #1a1a22;                 
+  --text-color: #e5e7eb;              
+  --gradient-primary: #7c3aed;        
+  --gradient-secondary: #10b981;      
+
+  /* Geometria */
+  --radius-sm: 8px;                   
+  --radius-lg: 20px;                  
+  --spacing: 16px;                    
+
+  /* Animação */
+  --transition-speed: 0.3s;
+  --transition-curve: ease-in-out;
+}
